@@ -1,0 +1,5 @@
+{
+  "name": "LexGuard: Hybrid Legal Clause Analyzer",
+  "description": "A sophisticated legal AI tool utilizing a hybrid architecture of transformer-based semantic modeling and rule-based logic to detect contradictions in legal clauses and provide explainable justifications.",
+  "requestFramePermissions": []
+}
